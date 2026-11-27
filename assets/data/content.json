@@ -3,7 +3,7 @@
     "name": "Kyoungmin Lee",
     "role": "Ph.D. Student, KAIST",
     "location": "Daejeon, Korea",
-    "summary": "Hi! I am a Ph.D. student at KAIST Robotics and Vision Lab, advised by Prof. Sunghoon Im. My research focuses on generative models for personalized and consistent visual generation and editing, as well as vision-language models. I'm interested in making generative models more expressive and applicable to real-world creative applications!",
+    "summary": "Hi! I am a Ph.D. student at KAIST Robotics and Vision Lab, advised by Prof. Sunghoon Im. I'm interested in exploring new creative possibilities with generative models!",
     "image": "assets/personal/KyoungminLEE_portrait.jpg",
     "imageAlt": "Portrait placeholder for Kyoungmin Lee",
     "socialLinks": [
@@ -40,7 +40,7 @@
   },
   "education": [
     {
-      "degree": "Ph.D. in Interdisciplinary Studies of Artificial Intelligence (ISAI)",
+      "degree": "Ph.D. in Graduate School of Culture Technology (GSCT)",
       "school": "KAIST, Daejeon, Korea 🇰🇷",
       "logo": "assets/personal/logo_kaist.png",
       "logoAlt": "KAIST logo",
